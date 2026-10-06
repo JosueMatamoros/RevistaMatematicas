@@ -1,8 +1,8 @@
 export const consejoEditor = [
   {
-    name: "Nuria Vanessa Figueroa Flores",
-    email: "nfigueroa@itcr.ac.cr",
-    role: "Directora",
+    name: "Luis Gerardo Meza Cascante",
+    email: "gemeza@itcr.ac.cr",
+    role: "Director",
     institution: "Escuela de Matemática",
     location: "Instituto Tecnológico de Costa Rica, Costa Rica",
   },
@@ -29,8 +29,8 @@ export const comiteEditorial = [
     location: "Instituto Tecnológico de Costa Rica, Costa Rica",
   },
   {
-    name: "Nuria Vanessa Figueroa Flores",
-    email: "nfigueroa@itcr.ac.cr",
+    name: "Luis Gerardo Meza Cascante",
+    email: "gemeza@itcr.ac.cr",
     institution: "Escuela de Matemática",
     location: "Instituto Tecnológico de Costa Rica, Costa Rica",
   },

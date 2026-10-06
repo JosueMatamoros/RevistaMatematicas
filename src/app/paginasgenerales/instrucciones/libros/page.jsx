@@ -90,9 +90,13 @@ export default function InstruccionesLibrosPage() {
               <li>
                 Presentarse en formato digital editable siguiendo la plantilla
                 disponible en{" "}
-                <span className="italic text-gray-500">
-                  (pendiente enlace de Overleaf de la plantilla)
-                </span>
+                <a
+                  href="/plantillas/Plantilla_Libros.zip"
+                  download
+                  className="font-semibold text-tec-blue-secondary hover:text-tec-blue-primary underline transition-colors duration-300"
+                >
+                  este enlace (plantilla LaTeX en formato .zip)
+                </a>
                 .
               </li>
             </ul>

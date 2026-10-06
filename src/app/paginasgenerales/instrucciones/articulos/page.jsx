@@ -82,9 +82,9 @@ export default function InstruccionesArticulosPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             <PersonCard
-              name="Nuria Vanessa Figueroa Flores"
-              email="nfigueroa@itcr.ac.cr"
-              role="Directora"
+              name="Luis Gerardo Meza Cascante"
+              email="gemeza@itcr.ac.cr"
+              role="Director"
               institution="Escuela de Matemática"
               location="Instituto Tecnológico de Costa Rica, Costa Rica"
             />

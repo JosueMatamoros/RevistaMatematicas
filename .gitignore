@@ -39,6 +39,7 @@ package-lock.json
 next-env.d.ts
 
 *.zip
+!public/plantillas/*.zip
 
 # deploy tools
 .build-checksums.json

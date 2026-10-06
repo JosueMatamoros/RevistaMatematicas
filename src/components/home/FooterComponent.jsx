@@ -38,8 +38,8 @@ export default function FooterComponent() {
           <h2 className="text-2xl font-bold text-[#0070d1] mb-6">Contactos</h2>
           <div className="space-y-5 text-gray-300">
             <div>
-              <p className="text-white font-semibold text-lg">Directora</p>
-              <p className="sm:text-start">Nuria Figueroa Flores</p>
+              <p className="text-white font-semibold text-lg">Director</p>
+              <p className="sm:text-start">Luis Gerardo Meza Cascante</p>
             </div>
             <div>
               <p className="text-white font-semibold text-lg">Editor</p>
