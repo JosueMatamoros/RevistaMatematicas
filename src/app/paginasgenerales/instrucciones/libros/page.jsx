@@ -91,7 +91,7 @@ export default function InstruccionesLibrosPage() {
                 Presentarse en formato digital editable siguiendo la plantilla
                 disponible en{" "}
                 <a
-                  href="/plantillas/Plantilla_Libros.zip"
+                  href={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/plantillas/Plantilla_Libros.zip`}
                   download
                   className="font-semibold text-tec-blue-secondary hover:text-tec-blue-primary underline transition-colors duration-300"
                 >
